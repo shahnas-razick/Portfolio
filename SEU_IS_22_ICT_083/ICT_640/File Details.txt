@@ -1,0 +1,7 @@
+Files that included in the folder 
+1. index.html
+2. style.css
+3. assets
+
+
+Visit Here - https://shahnas-razick.github.io/Portfolio/
